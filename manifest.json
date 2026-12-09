@@ -2,13 +2,13 @@
   "id": "/",
   "short_name": "BR鉄道",
   "name": "BR鉄道株式会社",
-  "description": "世界一、モフモフな旅をあなたに。",
+  "description": "BR鉄道株式会社は倒産しました。",
   "lang": "ja",
   "display": "standalone",
   "start_url": "/",
   "scope": "/",
-  "background_color": "#f7f5ef",
-  "theme_color": "#f7f5ef",
+  "background_color": "#1c1c1e",
+  "theme_color": "#1c1c1e",
   "icons": [
     {
       "src": "icon.svg",
